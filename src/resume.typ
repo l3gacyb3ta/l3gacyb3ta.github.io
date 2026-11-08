@@ -52,7 +52,7 @@ I design programs that get teenagers to ship real software, and I build the infr
 
 #v(0.2em)
 #text(font: "DejaVu Sans Mono", size: 8.5pt, fill: ink-muted)[
-  Burlington, VT + Anywhere Else -
+  Roswell, GA -
   #link("mailto:arcade.b.wise@gmail.com")[arcade.b.wise\@gmail.com] \
   #link("https://arcades.agency")[arcades.agency] -
   #link("https://github.com/l3gacyb3ta")[github.com/l3gacyb3ta] -
