@@ -1047,6 +1047,7 @@ fphtml(FILE *f, Glossary *glo, Lexicon *lex, Term *t)
 	fpattrescape(f, t->bref);
 	fputs("' />"
 		  "<meta name='author' content='" PROPERNAME "' />"
+		  "<meta name='fediverse:creator' content='@arcade@merveilles.town'>"
 		  "<meta name='viewport' content='width=device-width, initial-scale=1' />"
 		  "<link rel='icon' href='/media/icon/sigil.svg' type='image/svg+xml' />"
 		  "<link rel='icon' href='/favicon.ico' sizes='16x16 32x32 48x48' />"
